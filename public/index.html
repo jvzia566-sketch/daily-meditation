@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>每日冥想</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="card">
+      <p class="label">今日冥想</p>
+
+      <h1 id="question">问题加载中...</h1>
+
+      <textarea
+        id="answerInput"
+        placeholder="把今天的答案写在这里。不要急，像在光里坐一会儿。"
+      ></textarea>
+
+      <button id="saveButton">保存今日回答</button>
+
+      <p id="message"></p>
+    </section>
+
+    <section class="history">
+      <h2>过去的回答</h2>
+      <div id="answerList"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
